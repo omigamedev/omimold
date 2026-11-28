@@ -6,7 +6,7 @@
   "version": "0.51.0",
   "licence": "MIT",
   "min_app_version": "0.51.0",
-  "summary": "Molds to 3D print for casting resin and rubber: two-part molds with keys, sprue and vents, silicone mold boxes round a printed master, ring molds for tires, and a mold check.",
+  "summary": "Printed molds for casting resin and rubber: two-part molds with keys, sprue and vents, silicone mold boxes, tire ring molds and a mold check.",
   "category": "generators",
   "tags": [
     "molds",
